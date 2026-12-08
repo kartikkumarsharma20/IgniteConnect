@@ -1,0 +1,37 @@
+{
+  "name": "ignitehub-backend",
+  "version": "1.0.0",
+  "description": "IgniteHub Academy Community & Project Management Backend (Node.js + Express + MongoDB + Socket.IO)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "seed": "node src/utils/seed.js"
+  },
+  "keywords": [
+    "ignitehub",
+    "express",
+    "mongodb",
+    "mongoose",
+    "socketio",
+    "jwt"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.8.1",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
